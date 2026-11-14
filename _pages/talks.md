@@ -6,7 +6,7 @@ author_profile: true
 ---
 # Talks
 
-* **Experiment Design in Two-Sided Markets**
+* **One-sided Randomization in Two-sided Platform Experiments: Which Side Should be Randomized?**
   - Extended abstract accepted for parallel presentation at 2026 "Conference on Digital Experimentation" (CODE) at MIT
     
 * **Can Labor Markets Function in the Age of AI? The Evaluation Bottleneck in Hiring**
