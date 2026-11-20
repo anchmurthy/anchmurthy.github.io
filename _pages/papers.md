@@ -18,7 +18,7 @@ author_profile: true
 
 * **When Does Interference Matter? Decision-Making in Platform Experiments**
   <br>
-  [Ramesh Johari](https://web.stanford.edu/~rjohari/), [Hannah Li](https://hannahql.github.io/), *Anushka Murthy*, [Gabriel Weintraub](https://gsb-faculty.stanford.edu/gabriel-weintraub/). Under revision.
+  [Ramesh Johari](https://web.stanford.edu/~rjohari/), [Hannah Li](https://hannahql.github.io/), *Anushka Murthy*, [Gabriel Weintraub](https://sites.google.com/view/gabriel-weintraub-webpage/). Under revision.
   <br>
   [[arxiv](https://arxiv.org/abs/2410.06580)]
     
