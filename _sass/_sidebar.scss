@@ -72,9 +72,7 @@
 .author__avatar {
   display: table-cell;
   vertical-align: top;
-  width: 36px;
-  // set width only, for non-square avatars
-  // height: 36px;
+  width: 65px;
 
   @include breakpoint($large) {
     display: block;
@@ -82,17 +80,17 @@
     height: auto;
   }
 
-img {
-  max-width: 220px;
-  width: 100%;
-  height: auto;
-  border-radius: 50%;
-
-  @include breakpoint($large) {
-    padding: 5px;
-    border: 1px solid $border-color;
+  img {
+    max-width: 250px;
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    padding: 0;
+    border: none;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: 60% center;
   }
-}
 }
 
 .author__content {
